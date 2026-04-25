@@ -1,5 +1,3 @@
-# GUI
-
 The Tournaments GUI is opened with `/dt`. It shows all currently running tournaments and upcoming scheduled tournaments in an interactive inventory interface.
 
 ---
