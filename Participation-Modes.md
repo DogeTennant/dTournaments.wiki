@@ -58,7 +58,7 @@ Admins can bypass participation restrictions with:
 
 ```
 /dt forcejoin <tournament-id> <player>
-/dt forcejoin <tournament-id> *
+/dt forcejoin <tournament-id> all
 ```
 
-Using `*` force-joins every online player at once. This always bypasses fees and permission requirements.
+Using `all` force-joins every online player at once. This always bypasses fees and permission requirements.
