@@ -1,5 +1,3 @@
-# Objectives
-
 An objective defines what players need to do to earn points in a tournament. Set it with the `objective` key in your tournament config, and customise behaviour with `objective-options`.
 
 ---
