@@ -1,5 +1,3 @@
-# Commands & Permissions
-
 ## Commands
 
 Main command: `/dtournaments`  
