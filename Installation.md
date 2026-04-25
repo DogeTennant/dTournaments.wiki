@@ -1,5 +1,3 @@
-# Installation
-
 ## Requirements
 
 | Requirement | Version |
