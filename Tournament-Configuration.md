@@ -1,5 +1,3 @@
-# Tournament Configuration
-
 Each tournament lives in its own `.yml` file inside `plugins/dTournaments/tournaments/`. The file name (without `.yml`) is the tournament's **internal ID**, used by commands like `/dt start <id>`.
 
 Copy `example.yml` to create a new tournament. Fields marked **optional** can be omitted to use the global default or disable the feature.
