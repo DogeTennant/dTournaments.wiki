@@ -15,7 +15,7 @@ Alias: `/dt`
 | `/dt update` | `dtournaments.admin.update` | OP | Force-flush all in-memory scores to the database |
 | `/dt clear <id>` | `dtournaments.admin.clear` | OP | Reset all scores in a running tournament |
 | `/dt clearplayer <id> <player>` | `dtournaments.admin.clearplayer` | OP | Reset a specific player's score in a running tournament |
-| `/dt forcejoin <id> <player\|*>` | `dtournaments.admin.forcejoin` | OP | Force-join a player (or `*` for all online players) |
+| `/dt forcejoin <id> <player\|all>` | `dtournaments.admin.forcejoin` | OP | Force-join a player (or `all` for all online players) |
 | `/dt pools` | `dtournaments.admin.reload` | OP | List all pools with their IDs and next scheduled run time |
 | `/dt migrate confirm` | `dtournaments.admin.migrate` | OP | Migrate data from SQLite to MySQL (must be on SQLite) |
 
