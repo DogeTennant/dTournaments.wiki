@@ -30,7 +30,7 @@ Item rewards are managed through the in-game GUI:
 /dt rewards <tournament-id>
 ```
 
-Requires the `dtournaments.admin.rewards` permission. The GUI lets you set items for each place directly from your inventory. Item rewards are stored separately from the config YAML and stack with command rewards — a player in 1st place receives both.
+Requires the `dtournaments.admin.rewards` permission. The GUI lets you set items for each place directly from your inventory. Item rewards are stored separately from the config YAML and stack with command rewards - a player in 1st place receives both.
 
 ---
 
