@@ -47,7 +47,7 @@ MySQL uses **HikariCP** for connection pooling, bundled inside the plugin JAR. A
 4. Change `storage.type` to `mysql` in `config.yml`.
 5. Restart the server (or run `/dt reload`).
 
-The SQLite file is not deleted automatically — it remains as a backup.
+The SQLite file is not deleted automatically - it remains as a backup.
 
 > **Important:** Migration only works in the SQLite → MySQL direction. Run it before switching.
 
