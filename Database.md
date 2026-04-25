@@ -42,7 +42,7 @@ MySQL uses **HikariCP** for connection pooling, bundled inside the plugin JAR. A
 ## Migrating from SQLite to MySQL
 
 1. Ensure MySQL credentials are configured in `config.yml` (but `type` is still `sqlite`).
-2. Run `/dt migrate confirm` in-game or from console.
+2. Run `/dt migrate` in-game or from console.
 3. The plugin copies all data from SQLite to MySQL.
 4. Change `storage.type` to `mysql` in `config.yml`.
 5. Restart the server (or run `/dt reload`).
