@@ -1,5 +1,3 @@
-# Notifications
-
 dTournaments notifies players through boss bars, titles, action bars, sounds, and built-in broadcast messages.
 
 ---
