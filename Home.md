@@ -2,7 +2,7 @@
 
 Welcome to the official dTournaments documentation.
 
-dTournaments is a fully-featured tournament plugin for **Paper 26.1+**. It lets server owners run automated or manual competitions across a wide range of activities, with live scoreboards, boss bars, rewards, and deep customisation.
+dTournaments is a fully-featured tournament plugin for **Paper 1.21-26.1+**. It lets server owners run automated or manual competitions across a wide range of activities, with live scoreboards, boss bars, rewards, and deep customisation.
 
 ---
 
