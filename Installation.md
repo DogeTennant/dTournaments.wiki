@@ -2,7 +2,7 @@
 
 | Requirement | Version |
 |---|---|
-| [Paper](https://papermc.io/downloads/paper) (or a Paper fork) | **26.1+** |
+| [Paper](https://papermc.io/downloads/paper) (or a Paper fork) | **1.21-26.1+** |
 | Java | **21+** |
 
 dTournaments does **not** work on Spigot - it requires Paper's API.
